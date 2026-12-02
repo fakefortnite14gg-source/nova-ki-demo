@@ -1,0 +1,6 @@
+# Ersetze api.deine-domain.de durch eine Domain/Subdomain, die auf die Server-IP zeigt.
+api.deine-domain.de {
+    encode gzip
+    reverse_proxy api:8000
+}
+
